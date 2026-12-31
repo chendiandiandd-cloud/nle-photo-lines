@@ -1,0 +1,40 @@
+{
+  "name": "照片自带台词·黄昏河岸",
+  "size": [
+    1080,
+    1440
+  ],
+  "frames": 213,
+  "fps": 30,
+  "qa": [
+    17,
+    43,
+    68,
+    110,
+    149,
+    195
+  ],
+  "words": [
+    "BOTH SIDES OF THE RIVER KEPT A LITTLE LIGHT|河的这一头|和那一头的灯火",
+    "I WROTE YOUR NAME WHERE THE SEA COULD READ IT|把你的名字|写给海浪看",
+    "ONE MORE MINUTE BEFORE THE BLUE IS GONE|蓝色快要熄灭|再等一分钟吧",
+    "EACH STEP SOUNDS DIFFERENT WHEN WE WALK TOGETHER|一起走过的台阶|每一级都不一样"
+  ],
+  "slug": "nle-photo-lines",
+  "slots": 4,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words",
+    "format",
+    "page",
+    "colors"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0
+  ]
+}
